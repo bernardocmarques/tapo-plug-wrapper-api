@@ -1,0 +1,8 @@
+# Example configuration for the Tapo Turbo API
+# Save this file as config.py
+
+device_config = {
+    "tapoIp": "192.168.1.200", # Device IP on your LAN
+    "tapoEmail": "you@example.com", # Tapo account email used for the device (string)
+    "tapoPassword": "yourpassword" # Tapo account/device password (string)
+}
